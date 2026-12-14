@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="t d">
+  <title id="t">Example refill message</title>
+  <desc id="d">A chat bubble with a sample refill request and a reply from the care team confirming it was received.</desc>
+  <rect width="1200" height="600" fill="#f5f3ff"/>
+  <g font-family="Arial,sans-serif">
+    <rect x="180" y="70" width="640" height="250" rx="28" fill="#7c3aed"/>
+    <path d="M740 320l60 60v-60z" fill="#7c3aed"/>
+    <text x="220" y="130" font-size="26" font-weight="700" fill="#ede9fe">You</text>
+    <text x="220" y="180" font-size="28" fill="#fff">Refill for metformin 500 mg, twice daily.</text>
+    <text x="220" y="225" font-size="28" fill="#fff">5 days left. Please send to CVS on Main St.</text>
+    <text x="220" y="270" font-size="28" fill="#fff">Let me know if anything else is needed.</text>
+    <rect x="380" y="400" width="640" height="130" rx="28" fill="#fff" stroke="#ddd6fe" stroke-width="3"/>
+    <path d="M440 400l-40-50v50z" fill="#fff" stroke="#ddd6fe" stroke-width="3"/>
+    <rect x="410" y="394" width="60" height="12" fill="#fff"/>
+    <circle cx="440" cy="465" r="26" fill="#14b8a6"/>
+    <path d="M428 465l9 9 16-18" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="490" y="458" font-size="26" font-weight="700" fill="#0f172a">Care team</text>
+    <text x="490" y="496" font-size="24" fill="#475569">Request received and sent for review.</text>
+  </g>
+</svg>
